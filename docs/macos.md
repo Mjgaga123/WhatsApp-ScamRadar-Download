@@ -4,17 +4,17 @@
 - **芯片**：Apple Silicon（M1 / M2 / M3 / M4 系列；Intel 芯片独立版本将在后续发布）
 - **系统**：macOS 13 (Ventura) 及以上
 - **前提**：电脑上已安装并登录官方 **WhatsApp Desktop**（支持手机 WhatsApp 同步聊天记录到电脑）
-- **零额外依赖**：安装包已内置全部运行环境与离线 Apple Vision OCR 引擎，**无需安装 Python、无需安装 Xcode、无需使用终端**。
+- **零额外依赖**：安装包已内置全部运行环境、离线 Apple Vision OCR 鉴伪引擎与 WebKit 超清案例长图渲染引擎，**无需安装 Python、无需安装 Xcode、无需使用终端**。
 
 ---
 
 ## 安装步骤（3 步上手）
 
 ### 第 1 步：下载并安装
-1. 下载 [`WhatsApp-ScamRadar-v3.5.0-macOS-arm64.dmg`](../downloads/mac/WhatsApp-ScamRadar-v3.5.0-macOS-arm64.dmg)。
+1. 下载 [`WhatsApp-ScamRadar-v3.6.0-macOS-arm64.dmg`](../downloads/mac/WhatsApp-ScamRadar-v3.6.0-macOS-arm64.dmg)。
 2. *(可选安全校验)* 核对文件 SHA-256 与 [`downloads/SHA256SUMS.txt`](../downloads/SHA256SUMS.txt) 一致：
    ```bash
-   shasum -a 256 ~/Downloads/WhatsApp-ScamRadar-v3.5.0-macOS-arm64.dmg
+   shasum -a 256 ~/Downloads/WhatsApp-ScamRadar-v3.6.0-macOS-arm64.dmg
    ```
 3. 双击 `.dmg` 文件，把 **`WhatsApp-ScamRadar.app`** 拖入 **`Applications（应用程序）`**。
 
