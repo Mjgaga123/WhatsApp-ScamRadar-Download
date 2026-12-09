@@ -1,0 +1,1 @@
+68e6a42ab27fa935693b987a41e38738dbf8e36972cc90fc1ed4354eab2624ef  mac/WhatsApp-ScamRadar-v3.5.0-macOS-arm64.dmg

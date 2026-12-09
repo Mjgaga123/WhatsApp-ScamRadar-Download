@@ -1,0 +1,49 @@
+{
+  "pack_version": "2026.12.09.1",
+  "updated_at": "2026-12-09",
+  "description": "WhatsApp-ScamRadar 官方反诈特征指纹库（支持后台静默自动热更新）",
+  "rules": [
+    {
+      "id": "PACK_CLONE_BROKER_FINRA",
+      "category": "套牌券商信用背书话术",
+      "score": 40,
+      "keyword": "brokercheck"
+    },
+    {
+      "id": "PACK_OFFSHORE_CASH_U",
+      "category": "引导香港现金换U",
+      "score": 55,
+      "keyword": "带现金去到香港"
+    },
+    {
+      "id": "PACK_QUANT_TRIAL",
+      "category": "假量化系统试用/订阅诱饵",
+      "score": 45,
+      "keyword": "量化年度订阅"
+    },
+    {
+      "id": "PACK_STOCK_REPORT_DM",
+      "category": "诱导入群后私聊报备控盘",
+      "score": 35,
+      "keyword": "私聊我进行报备"
+    },
+    {
+      "id": "PACK_ANTI_AI_V2",
+      "category": "反AI核验洗脑话术",
+      "score": 45,
+      "keyword": "不要把AI当做绝对正确"
+    },
+    {
+      "id": "PACK_PENNY_STOCK_RALLY",
+      "category": "仙股拉高出货集结信号",
+      "score": 60,
+      "keyword": "统一市价挂单"
+    },
+    {
+      "id": "PACK_BLOCK_TRADE_SEAT",
+      "category": "假冒机构大宗席位诱饵",
+      "score": 55,
+      "keyword": "机构专属席位"
+    }
+  ]
+}
