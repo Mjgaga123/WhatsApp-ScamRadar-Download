@@ -1,7 +1,7 @@
 {
-  "pack_version": "2026.12.09.1",
-  "updated_at": "2026-12-09",
-  "description": "WhatsApp-ScamRadar 官方反诈特征指纹库（支持后台静默自动热更新）",
+  "pack_version": "2026.12.10.1",
+  "updated_at": "2026-12-10",
+  "description": "WhatsApp-ScamRadar v5.0 官方反诈特征指纹库（支持后台静默自动热更新）",
   "rules": [
     {
       "id": "PACK_CLONE_BROKER_FINRA",
@@ -44,6 +44,18 @@
       "category": "假冒机构大宗席位诱饵",
       "score": 55,
       "keyword": "机构专属席位"
+    },
+    {
+      "id": "PACK_FAKE_QUANT_APP_LAUNCH",
+      "category": "假量化APP内测/上市收网诱饵",
+      "score": 55,
+      "keyword": "量化系统APP即将上市"
+    },
+    {
+      "id": "PACK_ENTERPRISE_PROFILE",
+      "category": "引导安装企业级描述文件",
+      "score": 65,
+      "keyword": "信任企业级开发者"
     }
   ]
 }

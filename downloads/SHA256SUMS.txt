@@ -1,1 +1,1 @@
-32786a7c1a0f3cab5035477fdaeb0cda552003bff50f45ecb44300dc965396c5  mac/WhatsApp-ScamRadar-v3.6.0-macOS-arm64.dmg
+6a4272a7d1b00b42deb41f1539246f36b4aedd8bc52fcc50a547a1221363135e  mac/WhatsApp-ScamRadar-v5.0.0-macOS-arm64.dmg
