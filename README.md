@@ -1,7 +1,7 @@
-# WhatsApp-ScamRadar · 官方下载与安装指南 (v5.0.0)
+# WhatsApp-ScamRadar · 官方下载与安装指南 (v5.2.0)
 
 > **100% 本地只读、隐私优先的 WhatsApp 防诈骗实时哨兵与家庭守护工具**  
-> **双击启动即出带真实头像与聊天原图的《深度诈骗排查报告》→ 实时美股行情打假 & 仙股收割雷达 → 离线语音转写 / PDF 假牌照体检 / 假 APP 与 TestFlight 收网拦截 / 官方持牌监管库一键直链核查 → 「亲友守门人」资金红线隐私联动报警 → 一键输出 1:1 网页排版超清案例长图或一键信息打包给外部大模型深度分析！**
+> **双击打开自动定位本机活跃 WhatsApp 账号头像 → 4 阶段权威深度核查与定性结论揭晓 → 融合 5.1 底座 + lab.4.2 跨消息上下文反诈引擎 → 实时美股行情打假 & 仙股收割雷达 → 离线语音转写 / PDF 假牌照体检 / 假 APP 与 TestFlight 拦截 → 「亲友守门人」红线联动与「防漏监」断监提醒 → 一键输出 1:1 超清案例长图或外部大模型证据包！**
 
 > ⚠️ **安全声明**：本仓库为 **WhatsApp-ScamRadar 官方唯一公开下载发布页**（仅发布官方打包安装包与纯数据特征词库，**不包含闭源核心源码**）。请务必核对下方 `SHA-256` 校验值，切勿下载安装任何来路不明的第三方修改版或“破解版”。
 
@@ -11,22 +11,22 @@
 
 | 操作系统 | 当前状态 | 安装包 / 下载直链 | 详细说明 |
 | :--- | :--- | :--- | :--- |
-| **🍎 macOS（Apple Silicon · M1/M2/M3/M4）** | **✅ 已正式发布（v5.0.0）** | [**⬇️ 点击下载 `WhatsApp-ScamRadar-v5.0.0-macOS-arm64.dmg` (4.4 MB)**](https://github.com/Mjgaga123/WhatsApp-ScamRadar-Download/raw/main/downloads/mac/WhatsApp-ScamRadar-v5.0.0-macOS-arm64.dmg) | [查看 macOS 安装与权限指引](docs/macos.md) |
+| **🍎 macOS（Apple Silicon · M1/M2/M3/M4）** | **✅ 已正式发布（v5.2.0）** | [**⬇️ 点击下载 `WhatsApp-ScamRadar-v5.2.0-macOS-arm64.dmg` (4.6 MB)**](https://github.com/Mjgaga123/WhatsApp-ScamRadar-Download/raw/main/downloads/mac/WhatsApp-ScamRadar-v5.2.0-macOS-arm64.dmg) | [查看 macOS 安装与权限指引](docs/macos.md) |
 | **🍎 macOS（Intel 芯片）** | 🟡 规划构建中 | 即将补充 Intel 原生构建包 | [查看 macOS 说明](docs/macos.md) |
 | **🪟 Windows 10 / 11** | 🚧 专项适配开发中 | 敬请期待（正在适配 Windows 版 WhatsApp 数据库与本地 OCR） | [查看 Windows 适配进度说明](docs/windows.md) |
 | **🐧 Linux** | ℹ️ 暂不支持本地直读 | WhatsApp 官方无原生 Linux 桌面客户端 | [查看 Linux 说明与替代方案](docs/linux.md) |
 
 - **官方文件校验值（SHA-256）**：详见 [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt)
-  - `WhatsApp-ScamRadar-v5.0.0-macOS-arm64.dmg`：`6a4272a7d1b00b42deb41f1539246f36b4aedd8bc52fcc50a547a1221363135e`
+  - `WhatsApp-ScamRadar-v5.2.0-macOS-arm64.dmg`：`ed06a998a0f1f7f17e757a88feadff234ebff5ed69f84db3c69a902c76d2d452`
 
 ---
 
 ## 二、两种安装方式（macOS）
 
 ### 方式 1：普通用户 3 步双击安装（免终端、免装 Python/Xcode）
-1. 点击上方链接下载 **`WhatsApp-ScamRadar-v5.0.0-macOS-arm64.dmg`**；
+1. 点击上方链接下载 **`WhatsApp-ScamRadar-v5.2.0-macOS-arm64.dmg`**；
 2. 双击打开 `.dmg`，将 **`WhatsApp-ScamRadar.app`** 拖进右侧 **`Applications（应用程序）`** 文件夹；
-3. 打开 **`Applications（应用程序）`** 双击图标运行，首次按提示放行安全验证并授予 `Full Disk Access（完全磁盘访问权限）` 后，浏览器会自动弹出白底 **《深度诈骗排查报告》**！
+3. 打开 **`Applications（应用程序）`** 双击图标运行，首次按界面极简 2 步引导放行 `Full Disk Access（完全磁盘访问权限）` 后，系统自动感应放行并进入 **本机 WhatsApp 账号联动 → 5 步深度核查 → 定性结论揭晓 → 完整白底防诈报告**！
    - 完整图文步骤与常见问题见 👉 **[`docs/macos.md`](docs/macos.md)**
 
 ### 方式 2：把下面这句话直接发给你的 AI 助手一键安装（适合使用 Antigravity / Cursor / Claude Code 等 AI 工具的用户）
@@ -34,27 +34,26 @@
 
 ```text
 请帮我从官方公开下载仓库 https://github.com/Mjgaga123/WhatsApp-ScamRadar-Download 安装并启动最新版 WhatsApp-ScamRadar（macOS Apple Silicon）：
-1. 下载 downloads/mac/WhatsApp-ScamRadar-v5.0.0-macOS-arm64.dmg，并对照 downloads/SHA256SUMS.txt 核验 SHA-256 一致；
+1. 下载 downloads/mac/WhatsApp-ScamRadar-v5.2.0-macOS-arm64.dmg，并对照 downloads/SHA256SUMS.txt 核验 SHA-256 一致；
 2. 挂载 .dmg 将 WhatsApp-ScamRadar.app 复制到 /Applications/，清除隔离属性后启动它；
-3. 如果需要我在 macOS 系统设置里开启「完全磁盘访问权限」，请一步步指引我操作，启动后帮我打开本地排查控制台 http://127.0.0.1:8766。
+3. 如果需要我在 macOS 系统设置里开启「完全磁盘访问权限」，请一步步指引我把 WhatsApp-ScamRadar.app 拖入放行，启动后打开 http://127.0.0.1:8766/?launch=1。
 ```
 
 ---
 
-## 三、核心产品亮点（v5.0.0 阶段成果）
+## 三、核心产品亮点（v5.2.0 升级成果）
 
-1. **👨‍👩‍👧 亲友守门人（紧急联系人）红线联动报警（v5.0 新增）**
-   - 可绑定家人/子女/伴侣的 Bark 或微信 Webhook 通道，平时日常聊天**绝不打扰也不转发聊天原文与对方姓名**；**仅当触发资金/安全级极高危红线**（转账/USDT/假 APP 安装包/TestFlight/语音催入金/假 PDF 敲诈函/远程控屏/裸聊敲诈/小盘仙股收割）时，向紧急联系人推送脱敏红警提醒第一时间致电核实。
-2. **📈 实时美股行情联动验真 & 仙股收割雷达（v5.0 新增 · 独立开关）**
-   - 免 API Key 接入免费公开美股实时/历史行情接口（**仅传股票代码，0 字节图片或聊天外发**），自动抓出持仓截图现价越界、战绩表周日/休市日凭空交易、历史卖出价超出真实最高价；并自动区分“正规大盘养信任诱饵（静默留档）”与“低流动性小盘仙股砸盘收割（2 秒红警）”。
-3. **🛡️ 堵死收网期 3 大文字监控死角（v5.0 新增 · 0 字节上传云端）**
-   - **🎙️ 离线语音转文字反诈**：本机原生离线转写高危 WhatsApp 语音消息，专防骗子“改发语音催入金绕开文字留痕”。
-   - **📄 PDF 假牌照/假合同离线深扫 & 假 APP/TestFlight 专项红警**：原生 `PDFKit` 离线体检 PDF 抓假监管牌照、假保本协议、账户冻结/缴税敲诈函与内嵌钱包；同步强拦截 `TestFlight`、企业描述文件（`.mobileconfig`）、`.apk/.ipa/.dmg` 及远控下载链接。
-   - **🏛️ 套牌机构一键官方持牌监管库直链核查**：报告自动提供 **FINRA BrokerCheck / SEC IAPD / 香港证监会 SFC / 中国证监会** 一键核验入口，用“官方登记域名一致铁律”击穿套牌老牌券商话术。
-4. **🖼️ 一键输出 1:1 网页排版超清案例分享长图 + 📦 一键信息打包给外部大模型深度分析**
-   - 100% 本机离线渲染 2K 超清长图（默认开启公开分享匿名化，安全发朋友圈/小红书助人避坑）；支持一键打包 `.zip` / `.md`（含原图与专业反诈提示词）直接拖进豆包、DeepSeek、ChatGPT、Gemini 做零配置云端二次复核。
-5. **🔎 确定性《深度诈骗排查报告》+ 离线图片鉴伪 + 真实头像多团伙分簇 + 强制定期防潜伏轮查**
-   - 内置 Apple Vision 离线视觉鉴伪（时区穿帮、高精度持仓乘法算术穿帮、券商小数位漏零、跨人同电量模板、旧照年份穿帮），五大诈骗类型独立分簇，强制常驻按天/每 3 天/按周防潜伏轮查与每 6 小时特征库热更新。
+1. **🧠 全新融合 `5.1底座 + lab.4.2` 跨消息上下文反诈引擎（v5.2 新增）**
+   - 覆盖换号催款、代付/垫付、解冻费/释放费预付、验证码索取、隐蔽投资诱导与跨句拼接套路，并内置反诈科普/提醒语境过滤，高检出率同时显著降低误报；支持 300 条分页断点续扫与前缀游标确认，杜绝漏消息。
+2. **🛡️ 4 阶段权威启动核查 + 本机活跃 WhatsApp 账号头像核验（v5.2 新增）**
+   - 双击启动秒开页面：**① 自动定位本机活跃 WhatsApp 数据库并亮出你的真实头像与脱敏尾号 → ② 5 步沉稳全盘实时核查（带 3 格实时指标与真实耗时） → ③ 翡翠绿「深度防诈排查报告已签发」停顿确认 → ④ 核心定性结论揭晓屏（支持悬停细读）→ 自动展开完整白底报告**。
+   - **极简 2 步授权**：缺权限时支持一键同时打开系统权限页与 `Finder（访达）` 自动高亮软件图标，把图标拖进权限列表拨开开关即可自动开扫，全程零路径、零终端。
+3. **🩺 防漏监看门狗 & 监控状态提醒（v5.2 新增）**
+   - 后台自动监测读库健康度：连续 30 秒无法读取 WhatsApp 新消息（如权限变动或软件掉线）立即发 macOS 桌面横幅 + iPhone Bark 提醒，恢复读取自动通知，并支持可选「每天定时确认没掉线」。
+4. **👨‍👩‍👧 亲友守门人红线联动 + 📈 实时美股行情打假 & 仙股雷达 + 🎙️ 语音/PDF/假 APP 死角防线**
+   - 亲友通道平时绝不打扰不传原文，仅触发资金/安全红线时推送脱敏红警；免 API Key 公开美股行情核验（仅传股票代码，0 字节图片与聊天外发）；原生离线语音转文字与 PDF 假牌照体检；一键直达 FINRA / SEC / 香港证监会 SFC / 中国证监会核验。
+5. **🖼️ 一键输出 1:1 网页排版超清案例分享长图 + 📦 一键打包给外部大模型 + 💬 AI 细节追问**
+   - 100% 本地离线渲染 2K 超清匿名化分享长图；一键打包 `.zip` / `.md` 直接发给豆包、DeepSeek、ChatGPT、Gemini 复核；右侧 AI 追问抽屉升级支持实时日期与跨日聊天检索。
 
 ---
 
