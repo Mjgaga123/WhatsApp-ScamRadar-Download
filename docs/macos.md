@@ -1,4 +1,4 @@
-# 🍎 macOS 安装与使用步骤（Apple Silicon · v5.2.0）
+# 🍎 macOS 安装与使用步骤（Apple Silicon · v5.2.1）
 
 ## 系统要求
 - **芯片**：Apple Silicon（M1 / M2 / M3 / M4 系列）
@@ -11,10 +11,10 @@
 ## 3 步快速上手
 
 ### 第 1 步：下载并安装
-1. 下载 [`WhatsApp-ScamRadar-v5.2.0-macOS-arm64.dmg`](../downloads/mac/WhatsApp-ScamRadar-v5.2.0-macOS-arm64.dmg)。
+1. 下载 [`WhatsApp-ScamRadar-v5.2.1-macOS-arm64.dmg`](../downloads/mac/WhatsApp-ScamRadar-v5.2.1-macOS-arm64.dmg)。
 2. *(可选安全校验)* 核对文件 SHA-256 与 [`downloads/SHA256SUMS.txt`](../downloads/SHA256SUMS.txt) 一致：
    ```bash
-   shasum -a 256 ~/Downloads/WhatsApp-ScamRadar-v5.2.0-macOS-arm64.dmg
+   shasum -a 256 ~/Downloads/WhatsApp-ScamRadar-v5.2.1-macOS-arm64.dmg
    ```
 3. 双击 `.dmg` 文件，把 **`WhatsApp-ScamRadar.app`** 拖入右侧 **`Applications（应用程序）`**。
 
