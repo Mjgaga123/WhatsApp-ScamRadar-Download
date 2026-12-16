@@ -1,7 +1,7 @@
-# 🛡️ WhatsApp-ScamRadar · WhatsApp 聊天诈骗排查与对话实时监控提醒工具 (v5.2.1)
+# 🛡️ WhatsApp-ScamRadar · WhatsApp 聊天诈骗排查与对话实时监控提醒工具 (v5.2.2)
 
 [![Platform: macOS Apple Silicon](https://img.shields.io/badge/macOS-Apple%20Silicon%20(M1--M4)-blue.svg)](docs/macos.md)
-[![Version](https://img.shields.io/badge/Release-v5.2.1-indigo.svg)](VERSION)
+[![Version](https://img.shields.io/badge/Release-v5.2.2-indigo.svg)](VERSION)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20本地只读%20%7C%20绝不操作聊天窗口-success.svg)](DISCLAIMER.md)
 
 > **初心很简单：能帮一个是一个。**  
@@ -44,7 +44,10 @@
 - **🔕 对话中实时监控 · 仅高危红线强推**：日常观察期不刷屏打扰，仅在对方踩到诱导下载山寨 APP、开户入金、换 USDT、催转账等高危收网红线时，第一时间向电脑桌面与手机锁屏推送强警报；
 - **👨‍👩‍👧 亲友紧急红线联动**：可选绑定家人提醒通道，平时绝不打扰也不外泄聊天原文，仅触发资金级高危红线时推送脱敏预警提醒家人致电核实；
 - **🔁 定期防潜伏巡检 & 每日在岗确认**：自动定期抽查常规会话防止“前期伪装、后期变脸”，并内置守护状态异常报警、空闲定期复检与每日定时报平安确认，同时支持开机静默自启与反诈特征库自动更新；
-- **🔐 换号防串数据 & 单实例守护（v5.2.1 新增）**：本机切换 WhatsApp 账号或重建数据库时自动隔离旧报告、杜绝多号串数据；每份报告清晰标注「本次实时核查」或「历史存档」来源，且内置单实例防冲突启动保护。
+- **🔐 换号防串数据 & 单实例守护**：本机切换 WhatsApp 账号或重建数据库时自动隔离旧报告、杜绝多号串数据；每份报告清晰标注「本次实时核查」或「历史存档」来源，且内置单实例防冲突启动保护；
+- **📡 守护在岗全链路提醒 & 零打扰静默运行（v5.2.2 新增）**：
+  - 后台启动上线、手动停止/电脑关机退出，以及**电脑端 WhatsApp 彻底退出（导致同步暂停）或重新打开恢复**，都会第一时间推送手机提醒，让你时刻掌握真实守护状态；
+  - 纯后台静默运行，**不占 Mac 顶部菜单栏与 Dock 栏空间**；网页内置 **「⭐ 收藏/保存到桌面」** 一键生成桌面快捷图标，平时直接双击「应用程序」或桌面图标即可秒开控制台。
 
 ![对话中实时监控与手机锁屏高危预警提醒效果](docs/images/04-mobile-alerts.png)
 
@@ -54,13 +57,13 @@
 
 | 操作系统 | 当前状态 | 官方安装包下载 | 安装指引 |
 | :--- | :--- | :--- | :--- |
-| **🍎 macOS（Apple Silicon · M1/M2/M3/M4）** | **✅ 已发布 v5.2.1** | [**⬇️ 点击下载 `WhatsApp-ScamRadar-v5.2.1-macOS-arm64.dmg` (4.6 MB)**](https://github.com/Mjgaga123/WhatsApp-ScamRadar-Download/raw/main/downloads/mac/WhatsApp-ScamRadar-v5.2.1-macOS-arm64.dmg) | [查看 3 步安装步骤](docs/macos.md) |
+| **🍎 macOS（Apple Silicon · M1/M2/M3/M4）** | **✅ 已发布 v5.2.2** | [**⬇️ 点击下载 `WhatsApp-ScamRadar-v5.2.2-macOS-arm64.dmg` (5.5 MB)**](https://github.com/Mjgaga123/WhatsApp-ScamRadar-Download/raw/main/downloads/mac/WhatsApp-ScamRadar-v5.2.2-macOS-arm64.dmg) | [查看 3 步安装步骤](docs/macos.md) |
 | **🍎 macOS（Intel 芯片）** | 🟡 暂未提供 | 敬请期待 | [macOS 说明](docs/macos.md) |
 | **🪟 Windows 10 / 11** | 🚧 规划中 | 暂未发布 | [Windows 说明](docs/windows.md) |
 | **🐧 Linux** | ℹ️ 暂不支持 | WhatsApp 官方无原生 Linux 桌面客户端 | [Linux 说明](docs/linux.md) |
 
 - **官方文件校验值（SHA-256）**：详见 [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt)
-  - `WhatsApp-ScamRadar-v5.2.1-macOS-arm64.dmg`：`92b6fa0a632c81ec99338eb15b1d322b2b2b43004c5b628839fdf2b304244790`
+  - `WhatsApp-ScamRadar-v5.2.2-macOS-arm64.dmg`：`2e830e57976467c0b45ac8a9c85c49465e92338e9926a790bfb82e78b9bce0b7`
 
 ---
 
@@ -69,11 +72,11 @@
 > **前提**：电脑上已安装并登录官方 **WhatsApp Desktop**（手机 WhatsApp 聊天记录已同步到电脑）。
 
 1. **下载并拖入「应用程序」**  
-   点击上方链接下载 **`WhatsApp-ScamRadar-v5.2.1-macOS-arm64.dmg`**，双击打开后将 **`WhatsApp-ScamRadar.app`** 拖进右侧 **`Applications（应用程序）`**。
+   点击上方链接下载 **`WhatsApp-ScamRadar-v5.2.2-macOS-arm64.dmg`**，双击打开后将 **`WhatsApp-ScamRadar.app`** 拖进右侧 **`Applications（应用程序）`**。
 2. **首次打开放行（免费公益版无苹果商业公证）**  
    在 **`Applications（应用程序）`** 中双击 **`WhatsApp-ScamRadar`**；若系统弹出“无法验证开发者”，前往 **`System Settings（系统设置）→ Privacy & Security（隐私与安全性）`** 底部点一次 **`Open Anyway（仍要打开）`** 即可（详细步骤见 [`docs/macos.md`](docs/macos.md)）。
-3. **2 步拖拽授权 → 自动完成排查并开启守护**  
-   软件自动打开页面后，点击 **「🔓 一键打开授权窗口并定位图标」**，把 `Finder（访达）` 中高亮的 **`WhatsApp-ScamRadar.app`** 直接拖进 **`Full Disk Access（完全磁盘访问权限）`** 列表并打开开关 → 系统自动感应放行并出具完整排查报告；核对完后按需配置一次手机提醒并开启开机守护，即可关闭网页。
+3. **2 步授权 → 自动完成排查并开启守护**  
+   软件自动打开引导页后，点击 **「打开系统设置」** → 在 **`Full Disk Access（完全磁盘访问权限）`** 列表中勾选放行 **`WhatsApp-ScamRadar`**（若从旧版覆盖升级，先选中旧条目点左下角 **`−`** 移除再点 **`＋`** 重新添加）→ 若系统提示退出并重新打开请点确认，页面自动重连并签发完整排查报告；配好手机提醒并按需点击顶部 **「⭐ 收藏/保存到桌面」** 后即可关闭网页。
 
 ---
 
